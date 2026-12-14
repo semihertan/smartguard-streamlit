@@ -1,0 +1,50 @@
+.st-key-operations_center { font-family: "Segoe UI", system-ui, sans-serif; color: var(--console-text); }
+
+.st-key-operations_header { container: sg-header / inline-size; }
+
+.st-key-operations_header [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: .65rem 1rem;
+}
+.st-key-operations_header [data-testid="stColumn"] { width: auto; min-width: 0; }
+.st-key-operations_controls { gap: .45rem; }
+.st-key-operations_controls button {
+  min-height: 44px;
+  border-radius: 8px;
+  padding: .44rem .69rem;
+  gap: .42rem;
+  font-size: .8rem;
+  font-weight: 650;
+}
+.st-key-operations_controls button p { font-size: inherit; font-weight: inherit; color: inherit; }
+.st-key-operations_controls [data-testid="stIconMaterial"] { color: inherit; font-size: 1.12rem; }
+.st-key-operations_controls [data-testid="stBaseButton-primary"] {
+  background: #adbeff;
+  border-color: #adbeff;
+  color: #111a31;
+}
+.st-key-operations_controls [data-testid="stBaseButton-primary"]:is(:hover, :focus-visible) {
+  background: #c3cfff;
+  border-color: #c3cfff;
+}
+.st-key-operations_controls [data-testid="stBaseButton-secondary"] {
+  background: var(--console-panel);
+  border-color: var(--console-line);
+  color: var(--console-text);
+}
+.st-key-operations_controls [data-testid="stBaseButton-secondary"]:is(:hover, :focus-visible):enabled {
+  border-color: var(--console-accent);
+}
+.st-key-operations_controls [data-testid="stBaseButton-secondary"]:disabled {
+  color: var(--console-muted);
+  opacity: .55;
+}
+
+@container sg-header (max-width: 650px) {
+  .st-key-operations_header [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .st-key-operations_controls { justify-content: flex-start; }
+}

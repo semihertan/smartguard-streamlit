@@ -1,0 +1,23 @@
+[theme]
+base = "dark"
+primaryColor = "#9BAFFF"
+backgroundColor = "#0E152A"
+secondaryBackgroundColor = "#152039"
+textColor = "#EFF3FF"
+borderColor = "#2C3B5E"
+dataframeBorderColor = "#2C3B5E"
+dataframeHeaderBackgroundColor = "#152039"
+dataframeHeaderTextColor = "#EFF3FF"
+baseRadius = "0.65rem"
+showWidgetBorder = true
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#111A32"
+secondaryBackgroundColor = "#152039"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 64
