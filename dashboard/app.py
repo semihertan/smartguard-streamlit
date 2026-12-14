@@ -2,10 +2,16 @@
 
 from base64 import b64encode
 from pathlib import Path
+import sys
 
 import altair as alt
 import pandas as pd
 import streamlit as st
+
+# Streamlit Cloud adds the entrypoint directory to the import path.
+project_root = str(Path(__file__).resolve().parents[1])
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
 
 from dashboard.backend import load_predictor, load_release
 from dashboard.live import show_live
